@@ -37,7 +37,7 @@ app.use(session({
   }
 }));
 
-mongoose.connect('mongodb+srv://sachithpriyamantha1423:Hansi%401423@cluster0.k1zon.mongodb.net/petdaycare1', {
+mongoose.connect('mongodb+srv://sachithpriyamantha1423:Hansi%401423@cluster0.k1zon.mongodb.net/petdaycare', {
   useNewUrlParser: true,
   useUnifiedTopology: true
 })
