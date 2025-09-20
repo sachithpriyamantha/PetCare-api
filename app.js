@@ -21,7 +21,7 @@ const bookingsRouter = require('./routes/caregiveBooking');
 const app = express();
 
 app.use(cors({
-  origin: 'http://localhost:3000',
+  origin: 'https://pet-care-ten-zeta.vercel.app',
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE']
 }));
@@ -37,7 +37,7 @@ app.use(session({
   }
 }));
 
-mongoose.connect('mongodb://localhost:27017/petdaycare', {
+mongoose.connect('mongodb+srv://sachithpriyamantha1423:Hansi%401423@cluster0.k1zon.mongodb.net/petdaycare1', {
   useNewUrlParser: true,
   useUnifiedTopology: true
 })
